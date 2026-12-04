@@ -27,7 +27,7 @@
 
 ## Featured Engineering
 
-> Five of the six flagship repositories below ship with **zero-install browser demos or digital twins** hosted on GitHub Pages alongside native Python/C++ toolchains.
+> Five of the seven flagship repositories below ship with **zero-install browser demos or digital twins** hosted on GitHub Pages alongside native Python/C++ toolchains.
 
 <table>
   <thead>
@@ -49,6 +49,19 @@
       <td>
         <a href="https://github.com/ADCezar/Lookie">Repository</a><br />
         <code>JS</code> &middot; <code>Chrome MV3</code> &middot; <code>Multi-LLM</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong><a href="https://github.com/ADCezar/Telegram-AI-Assistant">Telegram-AI-Assistant</a></strong><br />
+        <sub>24/7 Modular Telegram AI Agent</sub>
+      </td>
+      <td>
+        Low-RAM (&lt;120 MiB) multimodal assistant (text, voice, image, PDF) powered by <strong>Gemini Interactions API</strong> with 21 tools across <strong>Obsidian</strong>, <strong>Google Workspace</strong>, 3-tier confirmations, 0-token digests, and an interactive setup wizard.
+      </td>
+      <td>
+        <a href="https://github.com/ADCezar/Telegram-AI-Assistant">Repository</a><br />
+        <code>Python</code> &middot; <code>Gemini API</code> &middot; <code>SQLite WAL</code>
       </td>
     </tr>
     <tr>
