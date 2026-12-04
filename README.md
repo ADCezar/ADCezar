@@ -29,6 +29,14 @@
   <a href="https://github.com/ADCezar/UPB-ACS-Coursework"><strong>UPB ACS Coursework</strong></a>
 </p>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg" />
+    <img alt="Core Engineering Focus — Autonomous AI & Agents, Full-Stack & Interactive Web, Embedded Systems & Digital Twins" src="./assets/focus-dark.svg" width="100%" />
+  </picture>
+</div>
+
 ---
 
 ## Featured Engineering
