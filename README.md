@@ -33,7 +33,7 @@
 
 ## Featured Engineering
 
-> Six of the eight featured repositories below ship with **zero-install browser apps or digital twins** hosted on GitHub Pages alongside native Python, JS, and C++ toolchains.
+> Six of the nine featured repositories below ship with **zero-install browser apps or digital twins** hosted on GitHub Pages alongside native Python, JS, and C++ toolchains.
 
 <table>
   <thead>
@@ -133,6 +133,19 @@
       <td>
         <a href="https://adcezar.github.io/Workforce-Compliance-Tracker/"><strong>Live Tool</strong></a> &middot; <a href="https://github.com/ADCezar/Workforce-Compliance-Tracker">Repo</a><br />
         <code>Python</code> &middot; <code>OpenPyXL</code> &middot; <code>SQLite</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong><a href="https://github.com/ionutradu252/commute">Commute</a></strong><br />
+        <sub>Intermodal Urban Carpooling PWA</sub>
+      </td>
+      <td>
+        Collaborative urban mobility platform featuring a <strong>Direct, 2-Driver Relay &amp; Bucharest Metrorex M1–M5 Dijkstra</strong> matching engine, atomic <strong>PostGIS / Supabase</strong> RPCs, partner QR eco-vouchers, and a <strong>Gemini Edge AI</strong> assistant.
+      </td>
+      <td>
+        <a href="https://github.com/ionutradu252/commute"><strong>Repo</strong></a><br />
+        <code>React&nbsp;19</code> &middot; <code>TypeScript</code> &middot; <code>PostGIS</code>
       </td>
     </tr>
     <tr>
