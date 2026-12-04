@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://adcezar.github.io" target="_blank" rel="noopener noreferrer">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="Cezar-Adrian Coman — Systems Engineering & Full-Stack AI Portfolio" src="./assets/banner-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Cezar-Adrian Coman — Systems Engineering & Full-Stack AI Portfolio" src="./assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -178,9 +178,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img alt="Technical Architecture & Engineering Stack Matrix" src="./assets/stack-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+    <img alt="Technical Architecture & Engineering Stack Matrix" src="./assets/tech-stack-dark.svg" width="100%" />
   </picture>
 </div>
 
