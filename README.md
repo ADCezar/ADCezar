@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>Systems Engineering Student at University Politehnica of Bucharest (ACS)</strong><br />
-  <sub>Designing deterministic software across <strong>embedded hardware</strong>, <strong>browser-native geospatial telemetry</strong>, <strong>interpretable ML</strong>, and <strong>developer tooling</strong>.</sub>
+  <sub>Designing deterministic software across <strong>embedded hardware</strong>, <strong>AI agents &amp; interpretable ML</strong>, <strong>browser-native geospatial telemetry</strong>, and <strong>full-stack tooling</strong>.</sub>
 </p>
 
 <p align="center">
@@ -20,6 +20,12 @@
   &nbsp;&middot;&nbsp;
   <a href="#architecture--stack"><strong>Architecture &amp; Stack</strong></a>
   &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/cezarcoman/"><strong>LinkedIn</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://tryhackme.com/p/koceanu"><strong>TryHackMe</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://adcezar.github.io/#contact"><strong>Contact</strong></a>
+  &nbsp;&middot;&nbsp;
   <a href="https://github.com/ADCezar/UPB-ACS-Coursework"><strong>UPB ACS Coursework</strong></a>
 </p>
 
@@ -27,14 +33,14 @@
 
 ## Featured Engineering
 
-> Five of the seven flagship repositories below ship with **zero-install browser demos or digital twins** hosted on GitHub Pages alongside native Python/C++ toolchains.
+> Six of the eight featured repositories below ship with **zero-install browser apps or digital twins** hosted on GitHub Pages alongside native Python, JS, and C++ toolchains.
 
 <table>
   <thead>
     <tr>
-      <th align="left" width="24%">Project</th>
-      <th align="left" width="48%">Engineering Focus &amp; Key Metrics</th>
-      <th align="left" width="28%">Links &amp; Stack</th>
+      <th align="left" width="23%">Project</th>
+      <th align="left" width="47%">Engineering Focus &amp; Key Metrics</th>
+      <th align="left" width="30%">Links &amp; Stack</th>
     </tr>
   </thead>
   <tbody>
@@ -44,11 +50,11 @@
         <sub>Chrome MV3 AI Assistant</sub>
       </td>
       <td>
-        Minimalist multi-provider AI side-panel assistant with <strong>Live Page DOM Context</strong>, interactive action execution, native <strong>MathML LaTeX</strong> rendering, and Web IDE attachment workflows.
+        Isolated <strong>Shadow DOM</strong> side-panel assistant with <strong>7 LLM providers</strong> (BYOK SSE streaming), <strong>Live Page Context</strong>, <strong>Preview/Apply/Undo DOM Actions</strong>, native <strong>MathML LaTeX</strong>, and Web IDE bridge.
       </td>
       <td>
         <a href="https://github.com/ADCezar/Lookie">Repository</a><br />
-        <code>JS</code> &middot; <code>Chrome MV3</code> &middot; <code>Multi-LLM</code>
+        <code>JS</code> &middot; <code>Chrome&nbsp;MV3</code> &middot; <code>Multi-LLM</code>
       </td>
     </tr>
     <tr>
@@ -57,11 +63,11 @@
         <sub>24/7 Modular Telegram AI Agent</sub>
       </td>
       <td>
-        Low-RAM (&lt;120 MiB) multimodal assistant (text, voice, image, PDF) powered by <strong>Gemini Interactions API</strong> with 21 tools across <strong>Obsidian</strong>, <strong>Google Workspace</strong>, 3-tier confirmations, 0-token digests, and an interactive setup wizard.
+        Low-RAM (&lt;120 MiB) multimodal assistant (text, voice, image, PDF) powered by <strong>Gemini Interactions API</strong> with <strong>30 modular tools</strong> across <strong>Obsidian</strong> &amp; <strong>Google Workspace</strong>, 3-tier confirmations, 0-token digests, and interactive CLI setup.
       </td>
       <td>
         <a href="https://github.com/ADCezar/Telegram-AI-Assistant">Repository</a><br />
-        <code>Python</code> &middot; <code>Gemini API</code> &middot; <code>SQLite WAL</code>
+        <code>Python</code> &middot; <code>Gemini&nbsp;API</code> &middot; <code>SQLite&nbsp;WAL</code>
       </td>
     </tr>
     <tr>
@@ -70,11 +76,11 @@
         <sub>Satellite Deforestation &amp; Erosion</sub>
       </td>
       <td>
-        Decodes live <strong>Hansen UMD v1.13 (2001–2025)</strong> 30m canopy loss tiles in browser Canvas, paired with click-anywhere pixel year inspection, 5-point <strong>Open-Meteo DEM</strong> slope scoring, and <strong>Sentinel-2 L2A</strong> links.
+        Decodes live <strong>Hansen UMD v1.13 (2001–2025)</strong> 30m canopy loss tiles in browser Canvas, paired with click-anywhere pixel-year inspection, 5-point <strong>Open-Meteo DEM</strong> slope scoring, and <strong>Sentinel-2 L2A</strong> links.
       </td>
       <td>
         <a href="https://adcezar.github.io/Forest-Explorer/"><strong>Live App</strong></a> &middot; <a href="https://github.com/ADCezar/Forest-Explorer">Repo</a><br />
-        <code>ES Modules</code> &middot; <code>Leaflet</code> &middot; <code>Raster API</code>
+        <code>ES&nbsp;Modules</code> &middot; <code>Leaflet</code> &middot; <code>Raster&nbsp;API</code>
       </td>
     </tr>
     <tr>
@@ -83,11 +89,11 @@
         <sub>Interpretable Predictive ML</sub>
       </td>
       <td>
-        Industrial defect classification pipeline built on an interpretable <strong>Spline-GAM</strong> achieving <strong>96.15% 5-Fold CV</strong> (<strong>0.9935 ROC-AUC</strong>) with an interactive browser telemetry simulator.
+        Leakage-free industrial defect pipeline built on a 36-param interpretable <strong>Spline-GAM</strong> achieving <strong>96.15% 5-Fold CV</strong> (<strong>0.9935 ROC-AUC</strong>) with an interactive browser telemetry simulator.
       </td>
       <td>
         <a href="https://adcezar.github.io/Smart-Factory-Quality-Control/"><strong>Live Demo</strong></a> &middot; <a href="https://github.com/ADCezar/Smart-Factory-Quality-Control">Repo</a><br />
-        <code>Python</code> &middot; <code>Spline-GAM</code> &middot; <code>Web Sim</code>
+        <code>Python</code> &middot; <code>Spline-GAM</code> &middot; <code>Web&nbsp;Sim</code>
       </td>
     </tr>
     <tr>
@@ -100,7 +106,7 @@
       </td>
       <td>
         <a href="https://adcezar.github.io/ESP32-Smart-Access-Control/"><strong>Live Twin</strong></a> &middot; <a href="https://github.com/ADCezar/ESP32-Smart-Access-Control">Repo</a><br />
-        <code>Embedded C++</code> &middot; <code>ESP32</code> &middot; <code>Wokwi</code>
+        <code>Embedded&nbsp;C++</code> &middot; <code>ESP32</code> &middot; <code>Wokwi</code>
       </td>
     </tr>
     <tr>
@@ -113,7 +119,7 @@
       </td>
       <td>
         <a href="https://adcezar.github.io/SocialGraph-Discovery-Engine/"><strong>Live Demo</strong></a> &middot; <a href="https://github.com/ADCezar/SocialGraph-Discovery-Engine">Repo</a><br />
-        <code>Python</code> &middot; <code>SQLite WAL</code> &middot; <code>Docker</code>
+        <code>Python</code> &middot; <code>SQLite&nbsp;WAL</code> &middot; <code>Docker</code>
       </td>
     </tr>
     <tr>
@@ -122,11 +128,24 @@
         <sub>Automated HR &amp; Compliance ETL</sub>
       </td>
       <td>
-        Multi-format occupational screening engine with smart duplicate-header auto-mapping, bi-monthly scheduling cycles, <strong>VBA-free per-service Excel/ZIP/EML</strong> exports, and SQLite transactional undo.
+        Multi-format occupational screening engine with duplicate-header auto-mapping, non-destructive <strong>CNP merge</strong>, multi-recipient <strong><code>.eml</code> drafts with embedded <code>.xlsx</code></strong>, and <strong>15-step SQLite undo</strong>.
       </td>
       <td>
         <a href="https://adcezar.github.io/Workforce-Compliance-Tracker/"><strong>Live Tool</strong></a> &middot; <a href="https://github.com/ADCezar/Workforce-Compliance-Tracker">Repo</a><br />
         <code>Python</code> &middot; <code>OpenPyXL</code> &middot; <code>SQLite</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong><a href="https://github.com/ADCezar/ADCezar.github.io">Cezar-OS</a></strong><br />
+        <sub>Interactive Retro CRT Portfolio</sub>
+      </td>
+      <td>
+        Vanilla JS retro CRT desktop OS with 8-edge resizable &amp; minimizable windows, <strong>CSS Container Query</strong> reflow, CLI terminal, Minesweeper, EN/RO CV print, <strong>70/70</strong> automated tests &amp; <strong>100</strong> Lighthouse.
+      </td>
+      <td>
+        <a href="https://adcezar.github.io/"><strong>Live Site</strong></a> &middot; <a href="https://github.com/ADCezar/ADCezar.github.io">Repo</a><br />
+        <code>Vanilla&nbsp;JS</code> &middot; <code>HTML5</code> &middot; <code>CSS3</code>
       </td>
     </tr>
   </tbody>
@@ -150,4 +169,4 @@
 
 - **University Politehnica of Bucharest — ACS (`2024 – Present`)**: B.Sc. in Systems Engineering (Applied Informatics), focusing on digital logic, computer architecture, control theory, numerical methods, and enterprise software design ([UPB-ACS-Coursework](https://github.com/ADCezar/UPB-ACS-Coursework)).
 - **Hardware-to-Browser Philosophy**: Writing clean, observable, dependency-light software that respects performance budgets — whether running PWM timers on an **ESP32**, SQLite WAL transactions in **Python**, or Web Mercator Canvas decoders directly in **Chromium**.
-- **Explore the OS Desktop**: Visit [**adcezar.github.io**](https://adcezar.github.io) for the interactive retro CRT portfolio (**Cezar-OS**).
+- **Connect**: [**adcezar.github.io**](https://adcezar.github.io) &middot; [**LinkedIn**](https://www.linkedin.com/in/cezarcoman/) &middot; [**TryHackMe**](https://tryhackme.com/p/koceanu) &middot; `comanczr@gmail.com`

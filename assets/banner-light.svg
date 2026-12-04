@@ -46,7 +46,7 @@
     <g transform="translate(628, 154)">
       <rect width="292" height="42" rx="9" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
       <text x="18" y="17" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" fill="#64748B">LIVE WEB DEMOS &amp; TWINS</text>
-      <text x="18" y="33" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" fill="#059669">adcezar.github.io  &#183;  6 FLAGSHIP REPOS</text>
+      <text x="18" y="33" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" fill="#059669">adcezar.github.io  &#183;  8 FEATURED  &#183;  6 LIVE</text>
     </g>
 
     <!-- Eyebrow Tag -->
@@ -59,7 +59,7 @@
     <text x="40" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#0F172A">Cezar-Adrian Coman</text>
 
     <!-- Subtitle -->
-    <text x="40" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#475569">Applied Informatics &amp; Embedded Systems &#8212; Faculty of Automatic Control &amp; Computer Science</text>
+    <text x="40" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#475569">Applied Informatics &amp; Embedded Systems &#183; UPB ACS, Bucharest</text>
 
     <!-- Domain Pills -->
     <g transform="translate(40, 156)">
@@ -67,13 +67,13 @@
       <circle cx="15" cy="16" r="3.5" fill="#059669" />
       <text x="26" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Embedded ESP32 &amp; IoT</text>
 
-      <rect x="182" y="0" width="180" height="32" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+      <rect x="182" y="0" width="174" height="32" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
       <circle cx="197" cy="16" r="3.5" fill="#0284C7" />
-      <text x="208" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">AI Tooling &amp; Spline-GAM</text>
+      <text x="208" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">AI Agents, LLMs &amp; ML</text>
 
-      <rect x="372" y="0" width="190" height="32" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
-      <circle cx="387" cy="16" r="3.5" fill="#0D9488" />
-      <text x="398" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Geospatial &amp; Data Systems</text>
+      <rect x="366" y="0" width="192" height="32" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+      <circle cx="381" cy="16" r="3.5" fill="#0D9488" />
+      <text x="392" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Geospatial &amp; Data Systems</text>
     </g>
   </g>
 
