@@ -1,20 +1,7 @@
 <div align="center">
-  <a href="https://adcezar.github.io" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Cezar-Adrian Coman — Systems Engineering &amp; Full-Stack AI Portfolio" src="./assets/hero-dark.svg" width="100%" />
-    </picture>
-  </a>
+<a href="https://adcezar.github.io" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Cezar-Adrian Coman — Systems Engineering &amp; Full-Stack AI Portfolio" src="./assets/hero-dark.svg" width="100%" /></picture></a><br />
+<a href="https://adcezar.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img alt="Portfolio" src="./assets/btn-portfolio-dark.svg" width="20%" /></picture></a><a href="https://www.linkedin.com/in/cezarcoman/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" width="20%" /></picture></a><a href="https://tryhackme.com/p/koceanu"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-tryhackme-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-tryhackme-light.svg" /><img alt="TryHackMe" src="./assets/btn-tryhackme-dark.svg" width="20%" /></picture></a><a href="https://github.com/ADCezar/UPB-ACS-Coursework"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-coursework-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-coursework-light.svg" /><img alt="Coursework" src="./assets/btn-coursework-dark.svg" width="20%" /></picture></a><a href="mailto:comanczr@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email" src="./assets/btn-email-dark.svg" width="20%" /></picture></a>
 </div>
-
-<p align="center">
-  <a href="https://adcezar.github.io"><img src="https://img.shields.io/badge/Portfolio-adcezar.github.io-E2F038?style=flat-square&labelColor=161B22" alt="Interactive OS Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/cezarcoman/"><img src="https://img.shields.io/badge/LinkedIn-cezarcoman-0A66C2?style=flat-square&labelColor=161B22" alt="LinkedIn" /></a>
-  <a href="https://tryhackme.com/p/koceanu"><img src="https://img.shields.io/badge/TryHackMe-koceanu-21262D?style=flat-square&logo=tryhackme&logoColor=E2F038&labelColor=161B22" alt="TryHackMe" /></a>
-  <a href="https://github.com/ADCezar/UPB-ACS-Coursework"><img src="https://img.shields.io/badge/Coursework-UPB_ACS-21262D?style=flat-square&logo=github&logoColor=white&labelColor=161B22" alt="UPB ACS Coursework" /></a>
-  <a href="mailto:comanczr@gmail.com"><img src="https://img.shields.io/badge/Email-comanczr%40gmail.com-21262D?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161B22" alt="Email" /></a>
-</p>
 
 <p align="center">
   <sub>Designing deterministic software across <strong>embedded hardware</strong>, <strong>AI agents &amp; interpretable ML</strong>, <strong>browser-native geospatial telemetry</strong>, and <strong>full-stack tooling</strong>.</sub>
@@ -28,7 +15,15 @@
   </picture>
 </div>
 
----
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-work-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-work-light.svg" />
+    <img alt="01 / Selected Work" src="./assets/section-work-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ## Featured Engineering
 
@@ -163,7 +158,15 @@
   </tbody>
 </table>
 
----
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-stack-light.svg" />
+    <img alt="02 / Toolchain" src="./assets/section-stack-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ## Architecture &amp; Stack
 
@@ -174,7 +177,15 @@
 | **Web &amp; Frameworks** | ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F) ![Leaflet](https://img.shields.io/badge/Leaflet-161B22?style=flat-square&logo=leaflet&logoColor=199900) ![Chrome MV3](https://img.shields.io/badge/Chrome_MV3-161B22?style=flat-square&logo=googlechrome&logoColor=4285F4) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=663399) |
 | **Embedded &amp; Infra** | ![ESP32](https://img.shields.io/badge/ESP32-161B22?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-161B22?style=flat-square&logo=arduino&logoColor=00878F) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux_%2F_systemd-161B22?style=flat-square&logo=linux&logoColor=FCC624) ![Azure VM](https://img.shields.io/badge/Azure_VM-161B22?style=flat-square&logo=icloud&logoColor=0078D4) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF) ![MATLAB](https://img.shields.io/badge/MATLAB_%2F_Simulink-161B22?style=flat-square&logo=octave&logoColor=E2F038) |
 
----
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-foundation-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-foundation-light.svg" />
+    <img alt="03 / Foundation" src="./assets/section-foundation-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ## Academic Foundation &amp; Focus
 

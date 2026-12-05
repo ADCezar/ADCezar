@@ -1,60 +1,67 @@
-<svg width="840" height="212" viewBox="0 0 840 212" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Engineering Focus — Autonomous AI &amp; Agents, Full-Stack &amp; Geospatial Web, Embedded IoT &amp; Digital Twins">
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Engineering Focus">
+  <!-- 01 Autonomous AI & Agents -->
   <g>
-    <rect x="0.5" y="0.5" width="263" height="211" rx="9.5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
-    <g stroke="#556B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="26" y="28" width="14" height="14" rx="2"/>
-      <line x1="33" y1="22" x2="33" y2="28"/>
-      <line x1="33" y1="42" x2="33" y2="48"/>
-      <line x1="20" y1="35" x2="26" y2="35"/>
-      <line x1="40" y1="35" x2="46" y2="35"/>
+    <rect x="0.5" y="0.5" width="287" height="219" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <g stroke="#556B00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="27" y="29" width="10" height="10" rx="1.5"/>
+      <line x1="32" y1="22" x2="32" y2="29"/>
+      <line x1="27" y1="34" x2="21" y2="34"/>
+      <line x1="21" y1="34" x2="21" y2="42"/>
+      <line x1="37" y1="34" x2="43" y2="34"/>
+      <line x1="43" y1="34" x2="43" y2="42"/>
+      <rect x="30" y="18" width="4" height="4" rx="0.8"/>
+      <rect x="19" y="42" width="4" height="4" rx="0.8"/>
+      <rect x="41" y="42" width="4" height="4" rx="0.8"/>
     </g>
-    <text x="242" y="40" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">01 // FOCUS</text>
+    <text x="266" y="38" text-anchor="end" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">01 / FOCUS</text>
 
-    <text x="20" y="88" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Autonomous AI</text>
-    <text x="20" y="114" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">&amp; Agents</text>
+    <text x="22" y="88" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Autonomous AI</text>
+    <text x="22" y="115" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">&amp; Agents</text>
 
-    <line x1="20" y1="134" x2="243" y2="134" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="20" y="160" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Gemini API · Multi-LLM</text>
-    <text x="20" y="185" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Spline-GAM · Automation</text>
+    <line x1="22" y1="136" x2="266" y2="136" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="22" y="164" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500">Gemini API · Multi-LLM</text>
+    <text x="22" y="190" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500">Spline-GAM · Automation</text>
   </g>
 
+  <!-- 02 Full-Stack & Geospatial Web (Magenta spark matching Figma REASON stage) -->
   <g>
-    <rect x="288.5" y="0.5" width="263" height="211" rx="9.5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
-    <g stroke="#556B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="308" y="23" width="26" height="22" rx="3"/>
-      <line x1="308" y1="30" x2="334" y2="30"/>
-      <polyline points="317 35 314 38 317 41"/>
-      <polyline points="325 35 328 38 325 41"/>
+    <rect x="306.5" y="0.5" width="287" height="219" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <g stroke="#A21CAF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="326" y="23" width="26" height="21" rx="2.5"/>
+      <line x1="326" y1="30" x2="352" y2="30"/>
+      <polyline points="335 34.5 332 37.5 335 40.5"/>
+      <polyline points="343 34.5 346 37.5 343 40.5"/>
     </g>
-    <text x="530" y="40" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">02 // FOCUS</text>
+    <text x="572" y="38" text-anchor="end" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">02 / FOCUS</text>
 
-    <text x="308" y="88" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Full-Stack &amp;</text>
-    <text x="308" y="114" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Geospatial Web</text>
+    <text x="328" y="88" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Full-Stack &amp;</text>
+    <text x="328" y="115" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Geospatial Web</text>
 
-    <line x1="308" y1="134" x2="531" y2="134" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="308" y="160" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">React · TypeScript · Canvas</text>
-    <text x="308" y="185" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Leaflet · PostGIS · Spring</text>
+    <line x1="328" y1="136" x2="572" y2="136" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="328" y="164" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500">React · TypeScript · Canvas</text>
+    <text x="328" y="190" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500">Leaflet · PostGIS · Spring</text>
   </g>
 
+  <!-- 03 Embedded IoT & Digital Twins -->
   <g>
-    <rect x="576.5" y="0.5" width="263" height="211" rx="9.5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
-    <g stroke="#556B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="596" y="25" width="22" height="18" rx="3"/>
-      <circle cx="603" cy="34" r="2.5" fill="#556B00" stroke="none"/>
-      <line x1="609" y1="31" x2="613" y2="31"/>
-      <line x1="609" y1="37" x2="613" y2="37"/>
-      <line x1="601" y1="20" x2="601" y2="25"/>
-      <line x1="613" y1="20" x2="613" y2="25"/>
-      <line x1="601" y1="43" x2="601" y2="48"/>
-      <line x1="613" y1="43" x2="613" y2="48"/>
+    <rect x="612.5" y="0.5" width="287" height="219" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <g stroke="#556B00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="633" y="25" width="22" height="18" rx="2.5"/>
+      <circle cx="640" cy="34" r="2.2" fill="#556B00" stroke="none"/>
+      <line x1="646" y1="31" x2="650" y2="31"/>
+      <line x1="646" y1="37" x2="650" y2="37"/>
+      <line x1="638" y1="20" x2="638" y2="25"/>
+      <line x1="650" y1="20" x2="650" y2="25"/>
+      <line x1="638" y1="43" x2="638" y2="48"/>
+      <line x1="650" y1="43" x2="650" y2="48"/>
     </g>
-    <text x="818" y="40" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">03 // FOCUS</text>
+    <text x="878" y="38" text-anchor="end" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">03 / FOCUS</text>
 
-    <text x="596" y="88" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Embedded IoT</text>
-    <text x="596" y="114" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">&amp; Digital Twins</text>
+    <text x="634" y="88" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Embedded IoT</text>
+    <text x="634" y="115" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">&amp; Digital Twins</text>
 
-    <line x1="596" y1="134" x2="819" y2="134" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="596" y="160" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">ESP32 · C/C++ · Servos</text>
-    <text x="596" y="185" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Blynk · Wokwi · Web Twin</text>
+    <line x1="634" y1="136" x2="878" y2="136" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="634" y="164" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500">ESP32 · C/C++ · Servos</text>
+    <text x="634" y="190" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500">Blynk · Wokwi · Web Twin</text>
   </g>
 </svg>
