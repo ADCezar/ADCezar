@@ -3,37 +3,28 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Cezar-Adrian Coman — Systems Engineering & Full-Stack AI Portfolio" src="./assets/hero-dark.svg" width="100%" />
+      <img alt="Cezar-Adrian Coman — Systems Engineering &amp; Full-Stack AI Portfolio" src="./assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
 
 <p align="center">
-  <strong>Systems Engineering Student at University Politehnica of Bucharest (ACS)</strong><br />
-  <sub>Designing deterministic software across <strong>embedded hardware</strong>, <strong>AI agents &amp; interpretable ML</strong>, <strong>browser-native geospatial telemetry</strong>, and <strong>full-stack tooling</strong>.</sub>
+  <a href="https://adcezar.github.io"><img src="https://img.shields.io/badge/Portfolio-adcezar.github.io-E2F038?style=flat-square&labelColor=161B22" alt="Interactive OS Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/cezarcoman/"><img src="https://img.shields.io/badge/LinkedIn-cezarcoman-0A66C2?style=flat-square&labelColor=161B22" alt="LinkedIn" /></a>
+  <a href="https://tryhackme.com/p/koceanu"><img src="https://img.shields.io/badge/TryHackMe-koceanu-21262D?style=flat-square&logo=tryhackme&logoColor=E2F038&labelColor=161B22" alt="TryHackMe" /></a>
+  <a href="https://github.com/ADCezar/UPB-ACS-Coursework"><img src="https://img.shields.io/badge/Coursework-UPB_ACS-21262D?style=flat-square&logo=github&logoColor=white&labelColor=161B22" alt="UPB ACS Coursework" /></a>
+  <a href="mailto:comanczr@gmail.com"><img src="https://img.shields.io/badge/Email-comanczr%40gmail.com-21262D?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161B22" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <a href="https://adcezar.github.io"><strong>Interactive OS Portfolio</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="#featured-engineering"><strong>Featured Engineering</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="#architecture--stack"><strong>Architecture &amp; Stack</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/cezarcoman/"><strong>LinkedIn</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://tryhackme.com/p/koceanu"><strong>TryHackMe</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://adcezar.github.io/#contact"><strong>Contact</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://github.com/ADCezar/UPB-ACS-Coursework"><strong>UPB ACS Coursework</strong></a>
+  <sub>Designing deterministic software across <strong>embedded hardware</strong>, <strong>AI agents &amp; interpretable ML</strong>, <strong>browser-native geospatial telemetry</strong>, and <strong>full-stack tooling</strong>.</sub>
 </p>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg" />
-    <img alt="Core Engineering Focus — Autonomous AI & Agents, Full-Stack & Interactive Web, Embedded Systems & Digital Twins" src="./assets/focus-dark.svg" width="100%" />
+    <img alt="Core Engineering Focus — Autonomous AI &amp; Agents, Full-Stack &amp; Geospatial Web, Embedded IoT &amp; Digital Twins" src="./assets/focus-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -176,13 +167,12 @@
 
 ## Architecture &amp; Stack
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
-    <img alt="Technical Architecture & Engineering Stack Matrix" src="./assets/tech-stack-dark.svg" width="100%" />
-  </picture>
-</div>
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC) ![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=00599C) ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![Bash](https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=E2F038) |
+| **AI / ML &amp; Data** | ![Google Gemini](https://img.shields.io/badge/Gemini_API-161B22?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![scikit-learn](https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![SQLite](https://img.shields.io/badge/SQLite_WAL-161B22?style=flat-square&logo=sqlite&logoColor=003B57) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-161B22?style=flat-square&logo=python&logoColor=E2F038) |
+| **Web &amp; Frameworks** | ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F) ![Leaflet](https://img.shields.io/badge/Leaflet-161B22?style=flat-square&logo=leaflet&logoColor=199900) ![Chrome MV3](https://img.shields.io/badge/Chrome_MV3-161B22?style=flat-square&logo=googlechrome&logoColor=4285F4) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=663399) |
+| **Embedded &amp; Infra** | ![ESP32](https://img.shields.io/badge/ESP32-161B22?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-161B22?style=flat-square&logo=arduino&logoColor=00878F) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux_%2F_systemd-161B22?style=flat-square&logo=linux&logoColor=FCC624) ![Azure VM](https://img.shields.io/badge/Azure_VM-161B22?style=flat-square&logo=icloud&logoColor=0078D4) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF) ![MATLAB](https://img.shields.io/badge/MATLAB_%2F_Simulink-161B22?style=flat-square&logo=octave&logoColor=E2F038) |
 
 ---
 
