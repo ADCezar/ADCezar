@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://adcezar.github.io" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Cezar-Adrian Coman — Systems Engineering &amp; Full-Stack AI Portfolio" src="./assets/hero-dark.svg" width="100%" /></picture></a><br />
+<a href="https://adcezar.github.io" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-v2-light.svg" /><img alt="Cezar-Adrian Coman — Systems Engineering &amp; Full-Stack AI Portfolio" src="./assets/hero-v2-dark.svg" width="100%" /></picture></a><br />
 <a href="https://adcezar.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img alt="Portfolio" src="./assets/btn-portfolio-dark.svg" width="20%" /></picture></a><a href="https://www.linkedin.com/in/cezarcoman/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" width="20%" /></picture></a><a href="https://tryhackme.com/p/koceanu"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-tryhackme-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-tryhackme-light.svg" /><img alt="TryHackMe" src="./assets/btn-tryhackme-dark.svg" width="20%" /></picture></a><a href="https://github.com/ADCezar/UPB-ACS-Coursework"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-coursework-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-coursework-light.svg" /><img alt="Coursework" src="./assets/btn-coursework-dark.svg" width="20%" /></picture></a><a href="mailto:comanczr@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email" src="./assets/btn-email-dark.svg" width="20%" /></picture></a>
 </div>
 
@@ -27,7 +27,7 @@
 
 ## Featured Engineering
 
-> Six of the nine featured repositories below ship with **zero-install browser apps or digital twins** hosted on GitHub Pages alongside native Python, JS, and C++ toolchains.
+> Six of the ten featured repositories below ship with **zero-install browser apps or digital twins** hosted on GitHub Pages alongside native Python, JS, and C++ toolchains.
 
 <table>
   <thead>
@@ -140,6 +140,19 @@
       <td>
         <a href="https://github.com/ionutradu252/commute"><strong>Repo</strong></a><br />
         <code>React&nbsp;19</code> &middot; <code>TypeScript</code> &middot; <code>PostGIS</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong><a href="https://github.com/AstaAsta-HackStage/hackstage-brand-copilot">HackStage Brand Copilot</a></strong><br />
+        <sub>White-Label Brand Partnerships Platform</sub>
+      </td>
+      <td>
+        6-person <strong>HackStage AI 2026</strong> multi-tenant platform for talent agencies: built the <strong>Interactive Pitch Microsite</strong> (<code>Three.js</code>, <code>GSAP</code>, ElevenLabs previews), <strong>Brand Client Portal</strong> (EU AI Act Delivery Room &amp; Gemini video QA), role-aware auth, and <code>/admin</code> dashboard.
+      </td>
+      <td>
+        <a href="https://www.youtube.com/watch?v=0BoF-WCukFA"><strong>Video Demo</strong></a> &middot; <a href="https://github.com/AstaAsta-HackStage/hackstage-brand-copilot">Repo</a><br />
+        <code>Next.js</code> &middot; <code>TypeScript</code> &middot; <code>Supabase</code>
       </td>
     </tr>
     <tr>
